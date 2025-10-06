@@ -10,3 +10,10 @@
 // Calcularea diferenței dintre două date,
 // în zile (presupunând că le ai în milisecunde):
 // nu inteleg ce se cere
+
+// Fă variabile pentru numele și
+// scorul unui jucător și afișează-le împreună:
+
+let numeJucator = "Ionut";
+let scorUnu = 1500;
+// nu inteleg verinta
