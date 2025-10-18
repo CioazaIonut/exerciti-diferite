@@ -17,3 +17,6 @@
 let numeJucator = "Ionut";
 let scorUnu = 1500;
 // nu inteleg verinta
+
+// Calculează diferența dintre două
+// date în zile (dacă le ai în milisecunde):
